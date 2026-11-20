@@ -17,10 +17,10 @@
 
 ### Week 2：開發環境與專案架構初始化
 請在完成下列任務後，將 `[ ]` 改為 `[x]`：
-- [X ] 成功建立 GitHub 帳號並 Clone 本專案至本機端。
-- [X ] 成功建立 `.venv` 虛擬環境，並透過 `.gitignore` 隱藏底層檔案。
-- [X ] 成功於虛擬環境內安裝通用套件清單 (`requirements.txt`) 與專屬硬體版本的 PyTorch。
-- [X ] 更新本 README 文件，填寫學號、姓名與 PyTorch 環境狀態。
+- [X] 成功建立 GitHub 帳號並 Clone 本專案至本機端。
+- [X] 成功建立 `.venv` 虛擬環境，並透過 `.gitignore` 隱藏底層檔案。
+- [X] 成功於虛擬環境內安裝通用套件清單 (`requirements.txt`) 與專屬硬體版本的 PyTorch。
+- [X] 更新本 README 文件，填寫學號、姓名與 PyTorch 環境狀態。
 - [X] 成功使用 Git 完成 `commit` 並 `push` 同步至 GitHub 雲端。
 
 
@@ -51,9 +51,9 @@
 # Week 10｜從計數到向量：關鍵字檢索 vs 語意檢索
 ### 下課前檢查清單
 
-- [ ] 所有 7 個 `TODO` 檢查都通過，notebook **保留輸出**並存檔
-- [ ] 反思 3 題已作答
-- [] `week10_retrieval_comparison.json` 已產生
+- [x] 所有 7 個 `TODO` 檢查都通過，notebook **保留輸出**並存檔
+- [x] 反思 3 題已作答
+- [x] `week10_retrieval_comparison.json` 已產生
 - [x] `requirements.txt` 和 `.gitignore` 已更新（由 `10_0_setup.ipynb` 自動完成）
 - [x] `AI_USAGE.md` 已新增 **Week 10** 段落：今天哪些地方問了 AI、AI 的回答哪裡正確或錯誤、你如何查證
 - [x] `README.md` 已更新：新增 **Week 10** 的說明（本週完成的內容、新增的檔案）
