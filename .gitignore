@@ -51,3 +51,6 @@ data/processed/**/*.json
 # Week 10：模型與向量檔不上傳
 models/
 data/embeddings/
+# Week 12：重新切塊資料不上傳
+data/processed_v2/
+data/processed_v2_800/
