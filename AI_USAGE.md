@@ -168,9 +168,23 @@ Notebook 保存的斷言結果：失敗，原因是獨立任務格的 ai_extract
 
 - **我寫的關鍵提示詞**（以下為原始提問的整理版，非逐字紀錄）：
   ```text
-  1. 幫我完成這週作業（Week 13 API key 設定與檢查），直接幫我操作。
-  2. .env 這個檔案是要做什麼的？API key 要去哪裡找？
-  3. Groq 登入出現 "Something went wrong" 錯誤，該怎麼辦？
+  1. 請依照 13_api_check.ipynb 的步驟，在 .venv 安裝 openai 與 python-dotenv，
+     更新 requirements.txt，並確認 .gitignore 已忽略 .env、.env 沒有被 Git 追蹤。
+
+  2. 請說明 .env 在專案中的用途：程式如何透過 load_dotenv() 讀取 GROQ_API_KEY，
+     以及為什麼 API key 要放在 .env，而不是直接寫在 notebook 中。
+
+  3. 我要在 Groq Console 建立 API key，請列出建立步驟，
+     並說明到期日 (Expiration) 應如何設定，才能避免期末前失效。
+
+  4. 登入 Groq Console 時出現 "Something went wrong. Try again later or contact your admin"，
+     請分析可能原因（瀏覽器擴充功能、cookie、學校帳號權限等），並提供排除步驟。
+
+  5. 請在不顯示完整 key 的前提下，檢查 .env 是否已正確存入以 gsk_ 開頭的 key，
+     並確認 notebook 輸出與 week13_api_check.json 中都沒有洩漏 key。
+
+  6. 請依照「沒有提供條文時」模型對兩題校規問題的實際回答，
+     比較其與校規答案的差異，並說明第 14 週為何需要「先檢索、再生成」。
   ```
 
 - **AI 的答案第一次就能用嗎？** [ ] 能　[x] 不能，我改了：Groq 第一次登入出錯，換方式重新登入後才成功。另外我第一次建立 key 後截圖給 AI 看，畫面上有完整的 key，AI 提醒這等於把 key 貼進 AI 對話，所以我到 API Keys 頁面刪掉那把 key，重新建立一把，這次直接複製貼到 `.env`、沒有截圖。第一次貼上後也忘了存檔，AI 檢查 `.env` 發現是空的，存檔後才通過。
