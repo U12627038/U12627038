@@ -166,7 +166,7 @@ Notebook 保存的斷言結果：失敗，原因是獨立任務格的 ai_extract
 
 - **我請 AI 幫忙做什麼**：請 AI（Claude Code）協助完成本週設定：在 `.venv` 安裝 `openai`、`python-dotenv`，更新 `requirements.txt`（同時刪掉打錯的 `matolotlib`），確認 `.gitignore` 已忽略 `.env`，建立 `.env` 範本，以及執行 notebook、產生 `week13_api_check.json`。Groq 帳號與 API key 由我自己在瀏覽器建立並貼進 `.env`，key 沒有提供給 AI。
 
-- **我寫的關鍵提示詞**（以下為原始提問的整理版，非逐字紀錄）：
+- **我寫的關鍵提示詞**（以下為原始提問整理並補充後的版本，非逐字紀錄）：
   ```text
   1. 請依照 13_api_check.ipynb 的步驟，在 .venv 安裝 openai 與 python-dotenv，
      更新 requirements.txt，並確認 .gitignore 已忽略 .env、.env 沒有被 Git 追蹤。
